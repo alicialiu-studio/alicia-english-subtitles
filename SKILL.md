@@ -17,6 +17,8 @@ description: Create and review English subtitles for long Chinese teaching video
 
 Work in resumable sections when needed, then unify terminology, timing, and style across the full video. Return one complete issue list grouped by wording, translation, timing, and style. Fix in one batch instead of asking for repeated continuation.
 
+Save a checkpoint after each completed stage, recording the input versions and the outputs produced. On restart, resume from the last valid checkpoint. If a source file, subtitle file, or setting changes, rerun the affected stages.
+
 ## Phone sample gate
 
 Before exporting the full video, render a phone sample containing the opening, longest English line, fastest speech, bright background, and a movement-cue passage. Check full-screen without zooming: readable text, no overflow or cropping, and no conflict with platform buttons, captions, or the top search bar. Export the full video only after the sample passes.
@@ -28,3 +30,5 @@ Check diagrams enlarged for text and line placement, then again in the finished 
 ## Delivery
 
 Deliver one clearly named latest version. State which parts received listening review, which received automated checks only, and which remain unverified.
+
+Comparing track timestamps checks for timing drift introduced during export. To verify subtitle sync, play the exported video and spot-check the beginning, middle, and end against the original speech. For movement cues, also check that the subtitle appears with the action it describes.
