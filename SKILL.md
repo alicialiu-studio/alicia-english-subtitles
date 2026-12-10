@@ -19,6 +19,8 @@ Work in resumable sections when needed, then unify terminology, timing, and styl
 
 Save a checkpoint after each completed stage, recording the input versions and the outputs produced. On restart, resume from the last valid checkpoint. If a source file, subtitle file, or setting changes, rerun the affected stages.
 
+Let local scripts scan the full video and list all structural issues at once. The model reads the summary first, then only the bilingual passages and context needed for judgment, instead of rereading large materials repeatedly. Review the full bilingual text in sections on the first pass, saving progress and conclusions per section; reuse reviewed, unchanged sections after an interruption. After batch fixes, rerun the script checks across the full video and focus semantic review on changed and affected passages.
+
 ## Phone sample gate
 
 Before exporting the full video, render a phone sample containing the opening, longest English line, fastest speech, bright background, and a movement-cue passage. Check full-screen without zooming: readable text, no overflow or cropping, and no conflict with platform buttons, captions, or the top search bar. Export the full video only after the sample passes.
