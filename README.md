@@ -4,6 +4,12 @@ A subtitle workflow for long Chinese teaching videos that need accurate English 
 
 It was built while subtitling a 27-minute Baduanjin lesson with 570 subtitle lines, traditional Chinese medicine terms, movement cues, and diagrams. The hard part was not typing subtitles. It was keeping meaning, timing, body cues, and readability together.
 
+## How to use
+
+Give your AI assistant this `SKILL.md`, then provide your edited video, Chinese transcript, or existing subtitles and ask it to follow the workflow below. For example: “Use alicia-english-subtitles to review this video and return one complete issue list before exporting.”
+
+This repository contains the workflow and review rules. It does not include the original video, full subtitles, or local automation scripts.
+
 ## Workflow
 
 1. Transcribe the Chinese speech, keeping the speaker's own words and short movement cues. Mark anything unclear instead of guessing.
