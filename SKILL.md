@@ -34,3 +34,10 @@ Check diagrams enlarged for text and line placement, then again in the finished 
 Deliver one clearly named latest version. State which parts received listening review, which received automated checks only, and which remain unverified.
 
 Comparing track timestamps checks for timing drift introduced during export. To verify subtitle sync, play the exported video and spot-check the beginning, middle, and end against the original speech. For movement cues, also check that the subtitle appears with the action it describes.
+
+
+## Revision checks
+
+- **Reuse reviewed sections.** For example, review 60 seconds at a time with five seconds of context on either side. Save the decision and its reason. Reopen unresolved sections and any section whose source, captions, surrounding context or review rules changed. Keep listening and visual checks separate from text review.
+- **Check across pauses.** Inspect adjacent cues even after a long pause or before a capital letter. In “Ready? They / turn left”, move “They” to the next cue. Check for a stranded subject after a comma as well. Preserve standalone commands such as “Stop.”
+- **Limit edits to the request.** Keep a baseline and list the cues approved for editing. Compare wording, line breaks and timing before export. If cue numbers changed, align by time and content first. Stop export on unexpected changes, resolve them and repeat the comparison. Report any requested edits still outstanding.
